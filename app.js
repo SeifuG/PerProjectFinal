@@ -1,6 +1,6 @@
 const SUPABASE_URL = 'https://rrxzqyrkgpypftoltori.supabase.co/rest/v1/';
 const SUPABASE_ANON_KEY = 'sb_publishable_wHGC2lo6nmjBM6T1aJ9SLQ_dsul_xxU';
-const EDGE_FUNCTION_URL = 'https://your-edge-function-url.edgefunctions.net/your-function';
+const EDGE_FUNCTION_URL = 'https://rrxzqyrkgpypftoltori.supabase.co/functions/v1/github-auth';
 
 const DB = 'your-database-name';
 
