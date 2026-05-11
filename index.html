@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Abound</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Help Abound</div>
+
+        <nav>
+            <button>About</button>
+            <button>Forum</button>
+        </nav>
+
+        <div id="auth-area">
+            <button>Sign In</button>
+        </div>
+    </header>
+
+    <main id ="about-page">
+        <section class ="hero">
+            <h1>Welcome to Help Abound</h1>
+            <p>A platform for thoughtful life advice.</p>
+        </section>
+
+        <section class="how-it-works">
+            <div>Sign In</div>
+            <div>Ask Questions</div>
+            <div>Get Answers</div>
+            <div>Pay It Forward</div>
+        </section>
+    </main>
+
+    <!--Forum-->
+    <section id="forum-page">
+        <div class="forum-header">
+            <h2>The Forum</h2>
+            <button>Ask a Question</button>
+        </div>
+
+        <div id="compose-box">
+            <textarea placeholder="Ask your question here..."></textarea>
+            <button>Submit</button>
+        </div>
+
+        <div id="posts-list"></div>
+    </section>
+
+    <!--DON'T TOUCH AUTHORIZATION-->
+    <div id="auth-modal">
+        <div class="modal-box">
+            <h2>Sign In with GitHub</h2>
+            <div class="device-code">XXXXXXXX</div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
